@@ -1,0 +1,14 @@
+﻿[package]
+name = "qexed-doc-gen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+qexed_doc = { git = "https://github.com/qexed/qexed", branch = "r1" }
+qexed_protocol = { git = "https://github.com/qexed/qexed", branch = "r1" }
+qexed_language = { git = "https://github.com/qexed/qexed", branch = "r1" }
+qexed_log = { git = "https://github.com/qexed/qexed", branch = "r1" }
+qexed_network = { git = "https://github.com/qexed/qexed", branch = "r1" }
+qexed_play_world = { git = "https://github.com/qexed/qexed", branch = "r1" }
+
+
